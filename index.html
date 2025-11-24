@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кондитерская</title>
+    <link type="image/x-icon" href="image/logo.ico" rel="shortcut icon">
+    <link rel="stylesheet" href="style.css"> 
+    <script type="text/javascript" src="app.js" defer=""></script>
+</head>
+<body>
+    <header>
+    	<div class="logo">
+        	<img src="image/logo.png">
+    </div>
+
+
+    <h1 class="site-title">Кондитер Денис</h1>   
+    <nav>
+        <ul>
+            <li><a href="#section1">О кондитере</a></li>
+            <li><a href="#section2">Кондитерские изделия</a></li>
+	    <li><a href="#section3">Рецепты</a></li>
+	    <li><a href="#section4">Видео приготовление торта</a></li>
+	    <li><a href="#section5">Заказать</a></li>
+        </ul>
+    </nav>
+  </header>
+    
+    <div class="slider-container">
+        <div class="slider">
+          <img src="image/t1.jpg" onclick="openFullscreenImage(this)">
+          <img src="image/t2.jpg" onclick="openFullscreenImage(this)">
+          <img src="image/t3.jpg" onclick="openFullscreenImage(this)">
+          <img src="image/t4.jpg" onclick="openFullscreenImage(this)">
+	  <img src="image/t5.jpg" onclick="openFullscreenImage(this)">
+        </div>
+        <button class="prev-button" aria-label="Посмотреть предыдущий слайд">&lt;</button>
+        <button class="next-button" aria-label="Посмотреть следующий слайд">&gt</button>  
+    </div>
+
+    <section id="section1">
+
+      <div class="text_o_mne">
+        <h1>О кондитере:</h1>
+        <k>Меня зовут Денис, и я создаю десерты, которые вдохновляют и радуют.
+        </k>
+        <k> Моя кондитерская — это место, где каждая деталь имеет значение, а каждый торт — это произведение искусства.
+        </k>
+        <k> Все десерты готовятся вручную из натуральных ингредиентов и с любовью к своему делу.
+        </k>
+
+      </div>
+
+    </section>
+
+
+    <section id="section2">
+      <h1>Галерея</h1>
+      <div class="gallery">
+        <div class="pich">
+	    <h2>Пирожные классические</h2>
+            <img src="image/piroz.jpg" class="pic" onclick="openFullscreenImage(this)">
+            <p>Состав: Мука пшеничная, яйца, сахар, сливочное масло, молоко, ванилин, сливки, какао, шоколад, фрукты и ягоды, желатин, глазурь.
+              </p>
+            <p>Цена: 149 рублей за 1 шт.
+              </p>
+        </div>
+
+        <div class="pich">
+	    <h2>Тирамису</h2>
+            <img src="image/tiram.jpg" class="pic" onclick="openFullscreenImage(this)">
+            <p>Состав: Савоярди (бисквитное печенье), яйца, сахар, маскарпоне, сливки, кофе (эспрессо), какао-порошок, ром или амаретто (по желанию).
+              </p>
+            <p>Цена: 549 рублей за 150 грамм.
+              </p>
+        </div>
+
+        <div class="pich">
+	    <h2>Торт "Фисташковый с малиной"</h2>
+            <img src="image/fist.jpg" class="pic" onclick="openFullscreenImage(this)">
+            <p>Состав: Мука, яйца, сахар, сливочное масло, фисташковая паста, сливки, белый шоколад, малина (свежая и пюре), желатин, ваниль, миндальная мука.
+              </p>
+            <p>Цена: 1799 рублей за 1 киллограмм.
+              </p>
+        </div>
+      </div>
+
+      <div class="gallery">
+
+	<div class="pich">
+	    <h2>Торт "Молочный ломтик"</h2>
+            <img src="image/lomt.jpg" class="pic" onclick="openFullscreenImage(this)">
+            <p>Состав: Мука, яйца, сахар, какао, сливочное масло, сгущённое молоко, сливки, желатин, ваниль, шоколад.
+              </p>
+            <p>Цена: 1799 рублей за 1 киллограмм.
+              </p>
+        </div>
+
+        <div class="pich">
+	    <h2>Торт "Тропиканка"</h2>
+            <img src="image/tropi.jpg" class="pic" onclick="openFullscreenImage(this)">
+            <p>Состав: Мука, яйца, сахар, сливочное масло, сливки, ананас, манго, маракуйя, желатин, кокосовая стружка, ваниль.
+              </p>
+            <p>Цена: 1699 рублей за 1 киллограмм.
+              </p>
+        </div>
+
+        <div class="pich">
+	    <h2>Торт "Белая Клубника"</h2>
+            <img src="image/klubn.jpg" class="pic" onclick="openFullscreenImage(this)">
+            <p>Состав: Мука, яйца, сахар, сливочное масло, сливки, клубника, белый шоколад, желатин, ваниль, сахарная пудра.
+              </p>
+            <p>Цена: 1999 рублей за 1 киллограмм.
+              </p>
+        </div>
+      </div>
+
+
+
+    <div id="fullscreen-container" class="hidden">
+      <span class="close-button" onclick="closeFullscreenImage()">&times;</span>
+      <img src="" alt="Полноэкранное изображение" id="fullscreen-image">
+    </div>
+
+    </section>
+
+
+
+    <section id="section3">
+      <h1>Подробные рецепты</h1>
+      <div class="gallery">
+        <div class="pich">
+	    <h2>Пирожные классические</h2>
+            <p>Бисквит: яйца взбить с сахаром до пышной белой массы, аккуратно вмешать просеянную муку и ванилин, добавить какао для шоколадного варианта, выложить в смазанную форму и выпекать при 180°C 20–25 минут, остудить и нарезать на порционные кусочки. Крем: сливки слегка подогреть, добавить растворённый желатин, взбить до пышности, постепенно добавить растопленное сливочное масло и шоколад, перемешать до однородности. Сборка: разрезать бисквит на слои при необходимости, промазать кремом, уложить фрукты или ягоды, сверху полить глазурью или посыпать какао, охладить 2–3 часа.
+              </p>
+        </div>
+
+        <div class="pich">
+	    <h2>Тирамису</h2>
+            <p>Крем: желтки взбить с половиной сахара до белой массы, добавить маскарпоне и перемешать до однородности, сливки взбить с оставшимся сахаром и аккуратно соединить с маскарпоне. Пропитка: кофе смешать с ромом или ликёром, быстро обмакнуть савоярди и уложить первым слоем в форму. Сборка: покрыть слоем крема, повторить слои ещё раз, охладить минимум 4 часа, перед подачей присыпать какао.
+              </p>
+        </div>
+
+        <div class="pich">
+	    <h2>Торт "Фисташковый с малиной"</h2>
+            <p>Бисквит: яйца взбить с сахаром до пышной пены, аккуратно вмешать муку и миндальную муку, выложить в форму и выпекать при 170°C 20–25 минут, остудить. Фисташковый мусс: сливки подогреть с белым шоколадом до растворения, добавить фисташковую пасту и ваниль, перемешать, добавить замоченный желатин, остудить до 25°C и взбить до лёгкой воздушной консистенции. Малиновый слой: подогреть малиновое пюре, добавить желатин и остудить до стабилизации. Сборка: на бисквит вылить малиновый слой, затем фисташковый мусс, охладить 4–6 часов, украсить свежей малиной и зеркальной глазурью.
+              </p>
+        </div>
+      </div>
+
+      <div class="gallery">
+
+	<div class="pich">
+	    <h2>Торт "Молочный ломтик"</h2>
+            <p>Бисквит: яйца взбить с сахаром, добавить муку и какао, выложить в форму и выпекать 20–25 минут при 180°C, остудить. Молочный крем: сливки подогреть с желатином и ванилью, добавить сгущённое молоко, взбить до пышности, растопить шоколад и соединить с частью крема для шоколадного слоя. Сборка: бисквит разрезать на слои, промазать молочным и шоколадным кремом чередующимися слоями, верх покрыть растопленным шоколадом, охладить 3–4 часа.
+              </p>
+        </div>
+
+        <div class="pich">
+	    <h2>Торт "Тропиканка"</h2>
+            <p>Бисквит: яйца взбить с сахаром, добавить просеянную муку, выложить в форму и выпекать при 180°C 25 минут, остудить. Фруктовый крем: сливки подогреть с ванилью, добавить желатин, взбить до пышности и аккуратно соединить с пюре из манго и маракуйи. Сборка: бисквит разрезать на слои, чередовать слои фруктового крема и нарезанных ананасов, обсыпать боковые стороны кокосовой стружкой, сверху украсить свежими тропическими фруктами, охладить до стабилизации.
+              </p>
+        </div>
+
+        <div class="pich">
+	    <h2>Торт "Белая Клубника"</h2>
+            <p>Бисквит: яйца взбить с сахаром до пышности, добавить муку и ваниль, выпекать 20 минут при 180°C, остудить. Крем: сливки взбить с сахарной пудрой, растопить белый шоколад и соединить с частью сливок, добавить замоченный желатин для стабилизации. Клубничный слой: клубнику превратить в пюре и добавить желатин. Сборка: бисквит промазать клубничным пюре и сливочным кремом, сверху уложить свежую клубнику, охладить 3–4 часа.
+              </p>
+        </div>
+      </div>
+     </section>
+
+
+
+
+     <section id="section4">
+
+     <h1>Видео приготовление торта "Карамельный орешек"</h1>
+        <video width="1280" height="720" autoplay muted loop controls>
+  	<source src="image/Cooking.mp4" type="video/mp4">
+        Ваш браузер не поддерживает видео.
+     </video>
+     </section>
+
+
+    <section id="section5">
+
+    <form class="obratnuj-zvonok" autocomplete="off" /*action='email.php'*/ method='post'>
+        <div class="form-zvonok"> 
+          
+          <div>
+            <label>ФИО <span>*</span></label>
+            <input type='text' name='name' required
+	     pattern="[А-Яа-яЁё\s]+"
+	     placeholder="Иванов Иван Иванович">
+	</div>
+          <div>
+            <label>Номер телефона (с кодом) <span>*</span></label>
+            <input type='text' name='phone' required
+	  pattern="\+[0-9\s]+"
+	  minlength="12" maxlength="12"
+ 	  placeholder="+79213318171">
+
+	     </div>
+          <div>
+            <label>Сообщение</label>
+            <input type='text' name='message'>
+          </div>
+
+          <div>
+            <label>Введите текст с картинки<span>*</span></label>
+            <input type='text' name='capcha' required
+	pattern="p5np">
+          </div>
+          <img src="image/capcha.jpg" class="pic">
+          <input class="bot-send-mail" type='submit' value='Послать заявку'>
+        </div>
+    </form>
+
+    </section>
+
+    <button id="scrollToTopButton">Вверх</button>
+
+
+</body>
+
+<footer style="width: 100%;">
+
+  <div class="social-icons">
+    <a href="https://web.telegram.org/" class="social-icon"><img src="image/tg.webp" alt="Tg"></a>
+    <a href="https://m.vk.com/" class="social-icon"><img src="image/vk.png" alt="Vk"></a>
+    <a href="https://www.tiktok.com/" class="social-icon"><img src="image/tt.png" alt="TT"></a>
+  </div>
+  
+</footer>
+
+
+</html>
